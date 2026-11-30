@@ -14,7 +14,7 @@ public class AC368 {
 			do {
 				cont += 10;
 				c -= h;
-			} while (c >= h);
+			} while (c >= 0);
 			System.out.println(cont);
 		} while (true);
 	}
