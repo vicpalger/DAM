@@ -12,9 +12,13 @@ public class R140 {
 				break;
 			}
 			for (int i = 0; i < num.length(); i++) {
+				System.out.print(num.charAt(i));
+				if (i != num.length()-1) {
+					System.out.print(" + ");
+				}
 				suma += num.charAt(i) - '0';
 			}
-			System.out.println(suma);
+			System.out.println(" = "+suma);
 			suma = 0;
 			
 		} while (true);
@@ -22,3 +26,4 @@ public class R140 {
 	}
 
 }
+//int num = Character.getNumericValue(char c); '2' --> 2
