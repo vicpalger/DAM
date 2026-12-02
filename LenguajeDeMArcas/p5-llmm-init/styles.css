@@ -1,0 +1,128 @@
+/* Tipografía y espaciado en rem. */
+html {
+    font-size: 100%;
+}
+
+body {
+    margin: 0;
+    background-color: #120e12;
+    color: #f5eeee;
+    font-family: Arial, sans-serif;
+}
+
+.site-header {
+    padding: 1.25rem 1rem;
+    background-color: #210f16;
+    text-align: center;
+    font-size: 1.125rem;
+}
+
+.logo {
+    margin: 0 0 0.75rem;
+    color: #ff666b;
+    font-size: 2rem;
+}
+
+/* Enlaces de navegación en línea. */
+.nav-item {
+    display: inline;
+    margin: 0 0.35rem;
+    color: #f5eeee;
+}
+
+.nav-item:hover {
+    color: #ff666b;
+}
+
+.banner img {
+    display: block;
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+}
+
+.contenido {
+    max-width: 62rem;
+    margin: 0 auto;
+    padding: 1.5rem 1rem;
+}
+
+.sinopsis {
+    font-size: 1rem;
+    line-height: 1.5rem;
+}
+
+/* Floats con anchos en % y márgenes laterales en px. */
+.img-left {
+    float: left;
+    width: 30%;
+    margin-right: 12px;
+}
+
+.img-right {
+    float: right;
+    width: 30%;
+    margin-left: 12px;
+}
+
+.sinopsis h2 {
+    margin: 0;
+    font-size: 1.25rem;
+}
+
+.sinopsis p {
+    margin: 0.5rem 0 1rem;
+}
+
+/* Enlace en bloque con relleno en rem. */
+.cta-block {
+    display: block;
+    clear: both;
+    padding: 0.75rem 1rem;
+    background-color: #8f1d2c;
+    color: #fff;
+    text-align: center;
+    text-decoration: none;
+}
+
+.cta-block:hover {
+    background-color: #a82738;
+    text-decoration: underline;
+}
+
+/* El clearfix cierra los floats de la sinopsis. */
+.clearfix::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+.galeria {
+    margin-top: 1.5rem;
+    text-align: center;
+}
+
+/* Miniaturas en línea con bordes, radios y separación en px. */
+.gal-item {
+    display: inline;
+    box-sizing: border-box;
+    width: 28%;
+    margin-right: 8px;
+    border: 2px solid #8f1d2c;
+    border-radius: 6px;
+    vertical-align: middle;
+}
+
+.gal-item:last-child {
+    margin-right: 0;
+}
+
+.gal-item:hover {
+    opacity: 0.85;
+}
+
+.site-footer {
+    padding: 0.5rem 1rem;
+    background-color: #210f16;
+    text-align: center;
+}
