@@ -1,14 +1,17 @@
+
 import java.util.Scanner;
 
 public class Ej74 {
 
 	public static void main(String[] args) {
 		Scanner s= new Scanner(System.in);
-		convierteEnPalabras(s.nextLine());
-
+		String nums = "", letras = "";
+		nums = s.nextLine();
+		letras = convierteEnPalabras(nums);
+		System.out.println(letras);
 	}
 
-	public static void convierteEnPalabras(String n) {
+	public static String convierteEnPalabras(String n) {
 		String nums = "";
 		for (int i = 0; i < n.length(); i++) {
 			switch (n.charAt(i)) {
@@ -43,9 +46,10 @@ public class Ej74 {
 				break;
 			}
 			if (i != n.length()-1) {
-				num += ", "
+				nums += ", ";
 			}
 		}
+		return nums;
 
 	}
 }
