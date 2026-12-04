@@ -1,30 +1,36 @@
+import java.util.Arrays;
 import java.util.Scanner;
 
 public class R171 {
 	public static void main(String[] args) {
-		int montañas = 0, construcciones = 0, numact = 0;
+		int montañas = 0, construcciones = 0, maxnum = 0 , posicion = 0 ;
 		Scanner s = new Scanner(System.in);
-		boolean entra = false; 
+		boolean mayor  = true; 
 		while (true) {
 			construcciones = 0;
-			montañas = 3; //s.nextInt();
+			montañas =s.nextInt();
 			if (montañas == 0)
 				break;
 			int[] cordillera = new int[montañas];
 			for (int i = 0; i < cordillera.length; i++) {
 				cordillera[i] = s.nextInt();
 			}
+			maxnum = cordillera[0];
 			for (int i = 0; i < cordillera.length; i++) {
-				numact = cordillera[i];
-				for (int j = 0; j < cordillera.length; j++) {
-					if (numact < cordillera[j]){
-						numact = cordillera[j];
+				if(cordillera[i]> maxnum) {
+					maxnum = cordillera[i];
+					posicion = i;
+				}
+			}
+			for (int i = 0; i < cordillera.length; i++) {
+				if (i <= posicion && i < cordillera.length-1) {
+					if (cordillera[1] > cordillera[i+1]) {
+						construcciones ++;
 					}
 				}
-
 			}
 			
-			System.out.println(numact);
+			System.out.println(construcciones);
 		}
 		
 	}
