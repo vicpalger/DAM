@@ -10,14 +10,15 @@ public class Ej78 {
 
 	}
 
-	public static void Exlosibo(int i) throws InterruptedException  {
-		for (int j = i; j < 0; j--) {
-			if (j!= 0 ) {
-				System.out.println("!BOOM!");
-			}else {
-				System.out.println(j);
-			}
+	public static void Exlosibo(int i) throws InterruptedException {
+		if (i == 0) {
 			Thread.sleep(1000);
+			System.out.println("!BOOM!");
+		}else {
+			Thread.sleep(1000);
+			System.out.println(i);
+			i--;
+			Exlosibo(i);
 		}
 	}
 

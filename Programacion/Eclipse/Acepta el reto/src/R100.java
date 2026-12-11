@@ -3,12 +3,24 @@ import java.util.Scanner;
 
 public class R100 {
 	public static void main(String[] args) {
-		int numeroOriguinal = 0, numeroInverso = 0 ;
+		int veces = 0;
 		Scanner s = new Scanner(System.in);
-		numeroOriguinal = s.nextInt();
-		numeroInverso = SapararNmeros(numeroOriguinal);
-		System.out.println(numeroInverso);
-		
+		veces = s.nextInt();
+		for (int i = 0; i < veces; i++) {
+			int cont = 0, numeroInverso = 0;
+			numeroInverso = s.nextInt();
+			while (numeroInverso != 6174) {
+				numeroInverso = SapararNmeros(numeroInverso);
+				cont++;
+				if (cont > 8) {
+					System.out.println(8);
+					break;
+				}
+			}
+			if (cont < 8) {
+				System.out.println(cont);
+			}
+		}
 	}
 
 	public static int SapararNmeros(int num) {
@@ -21,17 +33,34 @@ public class R100 {
 			num /= 10;
 			cont++;
 		}
-		return Vuelta(numeros);
+		return numeroInverso(numeros) - numeroOrdenado(numeros);
 	}
 
-	public static int Vuelta(int[] num) {
+	public static int numeroOrdenado(int[] num) {
 		int numero = 0;
 		String letrasnum = "";
 		Arrays.sort(num);
 		for (int i = 0; i < num.length; i++) {
-			letrasnum += String.valueOf(i);
+			letrasnum += String.valueOf(num[i]);
 		}
 		numero = Integer.parseInt(letrasnum);
+		return numero;
+	}
+
+	public static int numeroInverso(int[] num) {
+		int numero = 0;
+		String letrasnum = "";
+		Arrays.sort(num);
+		for (int i = num.length - 1; i > -1; i--) {
+			letrasnum += String.valueOf(num[i]);
+		}
+		if (letrasnum.length() < 4) {
+			for (int i = letrasnum.length(); i < 4; i++) {
+				letrasnum += 0;
+			}
+		}
+		numero = Integer.parseInt(letrasnum);
+
 		return numero;
 	}
 
