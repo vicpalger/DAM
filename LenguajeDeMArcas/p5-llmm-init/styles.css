@@ -1,128 +1,127 @@
-/* Tipografía y espaciado en rem. */
 html {
     font-size: 100%;
 }
 
 body {
     margin: 0;
-    background-color: #120e12;
-    color: #f5eeee;
+    background-color: #fff;
     font-family: Arial, sans-serif;
 }
 
-.site-header {
-    padding: 1.25rem 1rem;
-    background-color: #210f16;
-    text-align: center;
-    font-size: 1.125rem;
+.cabecera {
+    padding: 20px 16px;
+    background-color: #000000;
+    font-size: 18px;
 }
 
 .logo {
-    margin: 0 0 0.75rem;
-    color: #ff666b;
-    font-size: 2rem;
+    margin: 0 0 12px;
+    color: #fff;
+    font-size: 32px;
 }
 
-/* Enlaces de navegación en línea. */
-.nav-item {
-    display: inline;
-    margin: 0 0.35rem;
+
+.enlace-navegacion {
+    text-decoration: none;
+    margin: 0 6px;
     color: #f5eeee;
 }
 
-.nav-item:hover {
+.enlace-navegacion:hover {
     color: #ff666b;
 }
 
-.banner img {
+.imagen-principal img {
     display: block;
     width: 100%;
     max-height: 420px;
-    object-fit: cover;
 }
 
 .contenido {
-    max-width: 62rem;
-    margin: 0 auto;
-    padding: 1.5rem 1rem;
+    max-width: 992px;
+    padding: 24px 16px;
 }
 
 .sinopsis {
-    font-size: 1rem;
-    line-height: 1.5rem;
+    font-size: 16px;
+    line-height: 24px;
 }
 
-/* Floats con anchos en % y márgenes laterales en px. */
-.img-left {
+.imagen-izquierda {
     float: left;
     width: 30%;
     margin-right: 12px;
+    border: solid red;
+    border-radius: 15px;
+    height: 150px;
 }
 
-.img-right {
+.imagen-derecha {
     float: right;
     width: 30%;
     margin-left: 12px;
+    border: solid blue;
+    border-radius: 15px;
+    height: 150px;
 }
 
 .sinopsis h2 {
-    margin: 0;
-    font-size: 1.25rem;
+    font-size: 20px;
+
 }
 
-.sinopsis p {
-    margin: 0.5rem 0 1rem;
+p {
+    margin: 8px 0 16px;
 }
 
-/* Enlace en bloque con relleno en rem. */
-.cta-block {
-    display: block;
-    clear: both;
-    padding: 0.75rem 1rem;
-    background-color: #8f1d2c;
+
+.enlace-trailer {
+    border-radius: 5px;
+    margin: 10px;
+    padding: 15px 50px 15px 10px;
+    background-color: #000;
     color: #fff;
-    text-align: center;
     text-decoration: none;
 }
 
-.cta-block:hover {
+.enlace-trailer:hover {
     background-color: #a82738;
     text-decoration: underline;
 }
 
-/* El clearfix cierra los floats de la sinopsis. */
-.clearfix::after {
+.limpiar-flotantes::after {
     content: "";
     display: block;
     clear: both;
 }
 
 .galeria {
-    margin-top: 1.5rem;
-    text-align: center;
+    margin-top: 24px;
+    
 }
 
-/* Miniaturas en línea con bordes, radios y separación en px. */
-.gal-item {
+
+.imagen-galeria {
     display: inline;
     box-sizing: border-box;
     width: 28%;
+    height: 150px;
     margin-right: 8px;
-    border: 2px solid #8f1d2c;
+    border: 2px solid black;
     border-radius: 6px;
     vertical-align: middle;
 }
 
-.gal-item:last-child {
+.imagen-galeria:last-child {
     margin-right: 0;
 }
 
-.gal-item:hover {
+.imagen-galeria:hover {
     opacity: 0.85;
 }
 
-.site-footer {
-    padding: 0.5rem 1rem;
+.pie-de-pagina {
+    padding: 8px 16px;
     background-color: #210f16;
-    text-align: center;
+    
 }
