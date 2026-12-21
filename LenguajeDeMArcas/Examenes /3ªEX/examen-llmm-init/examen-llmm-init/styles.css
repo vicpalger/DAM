@@ -1,0 +1,108 @@
+/* ============ Base, variables y resets ============ */
+:root {
+    --bg: #0f1116;
+    --surface: #171b24;
+    --surface-2: #121620;
+    --text: #e9edf3;
+    --muted: #9aa3b2;
+    --primary: #ffd34e;
+    --accent: #7aa2ff;
+    --border: rgba(255, 255, 255, .12);
+    --shadow: 0 6px 20px rgba(0, 0, 0, .30);
+    --shadow-lg: 0 12px 32px rgba(0, 0, 0, .40);
+
+    /* sistema de espaciado */
+    --s-1: .25rem;
+    --s-2: .5rem;
+    --s-3: .75rem;
+    --s-4: 1rem;
+    --s-5: 1.25rem;
+    --s-6: 1.5rem;
+}
+
+html {
+    font-size: 16px;
+}
+
+* {
+    box-sizing: border-box;
+    text-decoration: none;
+     margin: 0;
+    padding: 0;
+
+}
+
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    line-height: 1.6;
+    font-size: 1rem;
+    background-color: var(--bg);
+    color: var(--text);
+    align-items: center;
+}
+.site-header{
+    background-color: var(--surface);
+    padding: 10px;
+}
+.site-header h1{
+    margin: 10px;
+}
+.site-header a{
+    color: var(--text);
+    margin: 10px;
+}
+.hero{
+    margin-left: 25%;
+}
+.hero h2{
+    padding: 15px;
+}
+.intro-aside{
+    display: flex;
+    padding: 10px;
+    background-color: var(--surface-2);
+    border: var(--border) solid 2px;
+    border-radius: 15px;
+}
+.img-left{
+    border: #7aa2ff solid 1px;
+    width: 30%;
+    border-radius: 15px;
+    margin-right: 10px;
+    padding: 5px;
+    float: left;
+}
+.img-right{
+    border:#ffd34e solid 1px;
+    width: 30%;
+    border-radius: 15px;
+    padding: 5px;
+    float: right;
+}
+.grid{
+    margin-left: 25%;
+    display: flex;
+}
+.grid h2{
+    margin: 25px;
+}
+.card{
+    background-color: var(--surface-2);
+    border: var(--border) solid 2px;
+    border-radius: 15px;
+    height: 250px;
+    width: 200px;
+    margin: 10px;
+}
+.card div{
+    
+    background-color: skyblue;
+    height: 100px;
+    border-radius: 15px 15px 0 0 ;
+    margin: 0;
+}
+.card a {
+    margin: 10px;
+    lighting-color: ;
+    
+}
